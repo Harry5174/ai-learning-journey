@@ -1,13 +1,13 @@
-# AI Learning Journey – Harry
+# 🧠 AI Learning Journey – Harry
 
-## Overview
-This repository serves as a central hub for my work across AI, machine learning, and backend systems.
+## 👋 Overview
+AI engineer focused on building real-world systems across machine learning, secure identity, and backend architectures.
 
-It organizes my projects into structured domains, covering learning, experimentation, and production-level engineering.
+This repository acts as a central hub organizing my work across learning, experimentation, and production-oriented engineering.
 
 ---
 
-## Core Focus Areas
+## 🚀 Core Focus Areas
 
 - Machine Learning & Deep Learning  
 - Generative AI & Agentic Systems  
@@ -16,46 +16,55 @@ It organizes my projects into structured domains, covering learning, experimenta
 
 ---
 
-## Secure Identity & Protocol Engineering
+## 🔐 Secure Identity & Protocol Engineering
 
 - 🔗 [oauth-compliance-suite-python](https://github.com/Harry5174/oauth-compliance-suite-python)  
-  Python-based OAuth 2.0 server combined with a compliance testing suite.
+  Stateless OAuth 2.0 and OpenID Connect server with Authlete integration and compliance testing.
 
 - 🔗 [oauth-systems-lab](https://github.com/Harry5174/oauth-systems-lab)  
-  Hands-on implementation of OAuth 2.0, CIMD, PKCE, and secure identity patterns for AI systems.
+  Incremental lab exploring OAuth 2.0, CIMD, PKCE, and secure identity patterns for AI systems.
 
 - 🔗 [authlete-python](https://github.com/Harry5174/authlete-python)  
-  Contributions and experimentation with Authlete’s Python SDK.
+  Fork with protocol-level fixes, experimentation, and contribution work to Authlete’s Python SDK.
 
 ---
 
-## Learning & Experiments
+## 🧪 Learning & Experiments
 
 - 🔗 [learn-python](https://github.com/Harry5174/learn-python)  
+  Python fundamentals, data structures, OOP, and hands-on exercises.
+
 - 🔗 [learn-deep-learning](https://github.com/Harry5174/learn-deep-learning)  
-- 🔗 [learn-generative-ai](https://github.com/Harry5174/learn-generative-ai)
-- 🔗 [learn-agentic-ai](https://github.com/Harry5174/learn-agentic-ai)
-- 🔗 [learn-nextjs](https://github.com/Harry5174/learn-nextjs)
+  Neural networks, optimization, and deep learning implementation notes.
+
+- 🔗 [learn-generative-ai](https://github.com/Harry5174/learn-generative-ai)  
+  Experiments with LLMs, hosted models, and applied generative systems.
+
+- 🔗 [learn-agentic-ai](https://github.com/Harry5174/learn-agentic-ai)  
+  Agentic workflows using tools like LiteLLM, CrewAI, and orchestration patterns.
+
+- 🔗 [learn-nextjs](https://github.com/Harry5174/learn-nextjs)  
+  Frontend development and full-stack experimentation using Next.js.
 
 ---
 
-## Applied Systems
+## 🧱 Applied Systems
 
 - 🔗 [meal-pos-system](https://github.com/Harry5174/meal-pos-system)  
-  Modular POS system for real-world workflows and system design practice.
+  Modular POS system for real-world workflows and scalable system design.
 
 ---
 
-## Private Work
+## 🔒 Private Work
 
 Some production and research projects are maintained privately, including:
 
-- Real-time AI voice agent systems  
+- Real-time AI voice agent systems (telephony + streaming)  
 - Clinical RAG pipelines  
-- Telephony-integrated AI systems  
+- End-to-end AI system integrations  
 
 ---
 
-## Goal
+## 🎯 Goal
 
-To build scalable, production-ready AI systems with strong foundations in engineering, security, and real-world deployment.
+To build scalable, production-grade AI systems that combine strong engineering, secure identity, and real-world deployment capabilities.
