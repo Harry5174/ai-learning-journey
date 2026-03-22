@@ -1,13 +1,13 @@
-# 🧠 AI Learning Journey – Harry
+# AI Learning Journey – Harry
 
-## 👋 Overview
+## Overview
 AI engineer focused on building real-world systems across machine learning, secure identity, and backend architectures.
 
 This repository acts as a central hub organizing my work across learning, experimentation, and production-oriented engineering.
 
 ---
 
-## 🚀 Core Focus Areas
+## Core Focus Areas
 
 - Machine Learning & Deep Learning  
 - Generative AI & Agentic Systems  
@@ -16,7 +16,7 @@ This repository acts as a central hub organizing my work across learning, experi
 
 ---
 
-## 🔐 Secure Identity & Protocol Engineering
+## Secure Identity & Protocol Engineering
 
 - 🔗 [oauth-compliance-suite-python](https://github.com/Harry5174/oauth-compliance-suite-python)  
   Stateless OAuth 2.0 and OpenID Connect server with Authlete integration and compliance testing.
@@ -29,7 +29,7 @@ This repository acts as a central hub organizing my work across learning, experi
 
 ---
 
-## 🧪 Learning & Experiments
+## Learning & Experiments
 
 - 🔗 [learn-python](https://github.com/Harry5174/learn-python)  
   Python fundamentals, data structures, OOP, and hands-on exercises.
@@ -48,14 +48,14 @@ This repository acts as a central hub organizing my work across learning, experi
 
 ---
 
-## 🧱 Applied Systems
+## Applied Systems
 
 - 🔗 [meal-pos-system](https://github.com/Harry5174/meal-pos-system)  
   Modular POS system for real-world workflows and scalable system design.
 
 ---
 
-## 🔒 Private Work
+## Private Work
 
 Some production and research projects are maintained privately, including:
 
@@ -65,6 +65,6 @@ Some production and research projects are maintained privately, including:
 
 ---
 
-## 🎯 Goal
+## Goal
 
 To build scalable, production-grade AI systems that combine strong engineering, secure identity, and real-world deployment capabilities.
