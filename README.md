@@ -31,17 +31,17 @@ It organizes my projects into structured domains, covering learning, experimenta
 
 ## Learning & Experiments
 
-- 🔗 learn-python  
-- 🔗 learn-deep-learning  
-- 🔗 learn-generative-ai  
-- 🔗 learn-agentic-ai  
-- 🔗 learn-nextjs  
+- 🔗 [learn-python](https://github.com/Harry5174/learn-python)  
+- 🔗 [learn-deep-learning](https://github.com/Harry5174/learn-deep-learning)  
+- 🔗 [learn-generative-ai](https://github.com/Harry5174/learn-generative-ai)
+- 🔗 [learn-agentic-ai](https://github.com/Harry5174/learn-agentic-ai)
+- 🔗 [learn-nextjs](https://github.com/Harry5174/learn-nextjs)
 
 ---
 
 ## Applied Systems
 
-- 🔗 meal-pos-system  
+- 🔗 [meal-pos-system](https://github.com/Harry5174/meal-pos-system)  
   Modular POS system for real-world workflows and system design practice.
 
 ---
